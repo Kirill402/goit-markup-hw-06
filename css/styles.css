@@ -938,14 +938,10 @@ button {
 /* TABLET */
 
 @media (min-width: 768px) {
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
+  .features-subtitle {
     text-align: left;
   }
+}
 
   .container {
     max-width: 768px;
@@ -1104,7 +1100,7 @@ button {
   .hero {
     background-image:
       linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
-      url("../images/hero-background-twox.jpg");
+      url("../images/hero-bg-tablet-twox.jpg");
   }
 }
 
