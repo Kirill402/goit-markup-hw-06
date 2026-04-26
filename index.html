@@ -16,6 +16,7 @@
     />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
+
   <body>
     <header class="header">
       <div class="container header-container">
@@ -23,9 +24,10 @@
           <a class="header-logo" href="./index.html">
             <span class="header-logo-web">Web</span>Studio
           </a>
+
           <ul class="header-list">
             <li class="header-item">
-              <a class="header-link current" href="./index.html">Studio</a>
+              <a class="header-link current" href="#studio">Studio</a>
             </li>
             <li class="header-item">
               <a class="header-link" href="#portfolio">Portfolio</a>
@@ -35,7 +37,8 @@
             </li>
           </ul>
         </nav>
-        <address class="header-address">
+
+        <address class="header-address" id="contacts">
           <ul class="header-address-list">
             <li class="header-item">
               <a class="header-address-link" href="mailto:info@devstudio.com">
@@ -49,18 +52,28 @@
             </li>
           </ul>
         </address>
+
+        <button class="header-burger-btn" type="button" data-menu-open>
+          <svg class="header-burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-heroicons-solid_menu"></use>
+          </svg>
+        </button>
       </div>
     </header>
+
     <main>
       <section class="hero">
-        <div class="container">
+        <div class="container hero-container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
-          <button class="hero-button" type="button">Order Service</button>
+          <button class="hero-btn" type="button" data-modal-open>
+            Order Service
+          </button>
         </div>
       </section>
-      <section class="features">
+
+      <section class="section features">
         <div class="container">
-          <h2 class="visually-hidden">Our Features</h2>
+          <h2 class="visually-hidden" id="studio">Our Features</h2>
 
           <ul class="features-list">
             <li class="features-item">
@@ -117,13 +130,17 @@
           </ul>
         </div>
       </section>
-      <section class="team">
+
+      <section class="section team">
         <div class="container">
           <h2 class="team-title">Our Team</h2>
+
           <ul class="team-list">
             <li class="team-item">
               <img
-                src="./images/team_mark.jpg"
+                class="team-image"
+                src="./images/tcmark.jpg"
+                srcset="./images/tcmark.jpg 1x, ./images/tcmark-twox.jpg 2x"
                 alt="Mark Guerrero"
                 width="264"
                 height="260"
@@ -163,9 +180,12 @@
                 </ul>
               </div>
             </li>
+
             <li class="team-item">
               <img
-                src="./images/team_tom.jpg"
+                class="team-image"
+                src="./images/tctom.jpg"
+                srcset="./images/tctom.jpg 1x, ./images/tctom-twox.jpg 2x"
                 alt="Tom Ford"
                 width="264"
                 height="260"
@@ -205,9 +225,12 @@
                 </ul>
               </div>
             </li>
+
             <li class="team-item">
               <img
-                src="./images/team_camilla.jpg"
+                class="team-image"
+                src="./images/tccamila.jpg"
+                srcset="./images/tccamila.jpg 1x, ./images/tccamila-twox.jpg 2x"
                 alt="Camila Garcia"
                 width="264"
                 height="260"
@@ -247,9 +270,12 @@
                 </ul>
               </div>
             </li>
+
             <li class="team-item">
               <img
-                src="./images/team_daniel.jpg"
+                class="team-image"
+                src="./images/tcdaniel.jpg"
+                srcset="./images/tcdaniel.jpg 1x, ./images/tcdaniel-twox.jpg 2x"
                 alt="Daniel Wilson"
                 width="264"
                 height="260"
@@ -292,21 +318,28 @@
           </ul>
         </div>
       </section>
-      <section class="portfolio" id="portfolio">
+
+      <section class="section portfolio">
         <div class="container">
-          <h2 class="portfolio-title">Our Portfolio</h2>
+          <h2 class="portfolio-title" id="portfolio">Our Portfolio</h2>
+
           <ul class="portfolio-list">
             <li class="portfolio-item">
               <div class="portfolio-cover-wrap">
                 <img
-                  src="./images/portfolio-1.jpg"
-                  alt="Banking App"
+                  src="./images/portfolio-banking.jpg"
+                  srcset="
+                    ./images/portfolio-banking.jpg      1x,
+                    ./images/portfolio-banking-twox.jpg 2x
+                  "
+                  alt="Mobile banking app interface with financial management screens"
                   width="360"
                   height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
                 </p>
               </div>
               <div class="portfolio-card-content">
@@ -314,17 +347,23 @@
                 <p class="portfolio-text">App</p>
               </div>
             </li>
+
             <li class="portfolio-item">
               <div class="portfolio-cover-wrap">
                 <img
-                  src="./images/portfolio-2.jpg"
-                  alt="Cashless Payment"
+                  src="./images/portfolio-payment.jpg"
+                  srcset="
+                    ./images/portfolio-payment.jpg      1x,
+                    ./images/portfolio-payment-twox.jpg 2x
+                  "
+                  alt="Smartphone making a contactless payment via QR code"
                   width="360"
                   height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
                 </p>
               </div>
               <div class="portfolio-card-content">
@@ -332,17 +371,23 @@
                 <p class="portfolio-text">Marketing</p>
               </div>
             </li>
+
             <li class="portfolio-item">
               <div class="portfolio-cover-wrap">
                 <img
-                  src="./images/portfolio-3.jpg"
-                  alt="Meditation App"
+                  src="./images/portfolio-meditation.jpg"
+                  srcset="
+                    ./images/portfolio-meditation.jpg      1x,
+                    ./images/portfolio-meditation-twox.jpg 2x
+                  "
+                  alt="Meditation and relaxation mobile app displayed on a smartphone"
                   width="360"
                   height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
                 </p>
               </div>
               <div class="portfolio-card-content">
@@ -350,17 +395,23 @@
                 <p class="portfolio-text">App</p>
               </div>
             </li>
+
             <li class="portfolio-item">
               <div class="portfolio-cover-wrap">
                 <img
-                  src="./images/portfolio-4.jpg"
-                  alt="Taxi Service"
+                  src="./images/portfolio-taxi.jpg"
+                  srcset="
+                    ./images/portfolio-taxi.jpg      1x,
+                    ./images/portfolio-taxi-twox.jpg 2x
+                  "
+                  alt="Driver using a taxi service mobile app while driving a car"
                   width="360"
                   height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
                 </p>
               </div>
               <div class="portfolio-card-content">
@@ -368,17 +419,23 @@
                 <p class="portfolio-text">Marketing</p>
               </div>
             </li>
+
             <li class="portfolio-item">
               <div class="portfolio-cover-wrap">
                 <img
-                  src="./images/portfolio-5.jpg"
-                  alt="Screen Illustrations"
+                  src="./images/portfolio-illustrations.jpg"
+                  srcset="
+                    ./images/portfolio-illustrations.jpg      1x,
+                    ./images/portfolio-illustrations-twox.jpg 2x
+                  "
+                  alt="Colorful mobile app screen illustrations and UI designs"
                   width="360"
                   height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
                 </p>
               </div>
               <div class="portfolio-card-content">
@@ -386,17 +443,23 @@
                 <p class="portfolio-text">Design</p>
               </div>
             </li>
+
             <li class="portfolio-item">
               <div class="portfolio-cover-wrap">
                 <img
-                  src="./images/portfolio-6.jpg"
-                  alt="Online Courses"
+                  src="./images/portfolio-courses.jpg"
+                  srcset="
+                    ./images/portfolio-courses.jpg      1x,
+                    ./images/portfolio-courses-twox.jpg 2x
+                  "
+                  alt="Smiling woman wearing headphones during online learning"
                   width="360"
                   height="300"
                 />
                 <p class="portfolio-overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
+                  · Cloud Storage App
                 </p>
               </div>
               <div class="portfolio-card-content">
@@ -408,7 +471,8 @@
         </div>
       </section>
     </main>
-    <footer class="footer" id="contacts">
+
+    <footer class="footer">
       <div class="container footer-container">
         <div class="footer-left">
           <a href="./index.html" class="footer-logo">
@@ -460,8 +524,8 @@
             <input
               class="footer-subscribe-input"
               type="email"
-              name="footer-email"
-              id="footer-email"
+              name="subscribe"
+              id="subscribe"
               placeholder="E-mail"
             />
             <button class="footer-subscribe-btn" type="submit">
@@ -474,9 +538,10 @@
         </div>
       </div>
     </footer>
-    <div class="backdrop">
+
+    <div class="backdrop" data-modal>
       <div class="modal">
-        <button type="button" class="modal-close-btn">
+        <button type="button" class="modal-close-btn" data-modal-close>
           <svg class="modal-close-icon" width="8" height="8">
             <use href="./images/icons.svg#icon-close"></use>
           </svg>
@@ -547,6 +612,7 @@
               name="user-privacy"
               id="user-privacy"
               value="true"
+              required
             />
             <label class="modal-checkbox-label" for="user-privacy">
               <span class="modal-checkbox-custom">
@@ -560,9 +626,89 @@
               </span>
             </label>
           </div>
+
           <button type="submit" class="modal-submit-btn">Send</button>
         </form>
       </div>
     </div>
+
+    <div class="mobile-menu" data-menu>
+      <div class="container mobile-menu-container">
+        <button class="mobile-menu-close-btn" type="button" data-menu-close>
+          <svg class="mobile-menu-close-icon" width="8" height="8">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
+
+        <div class="mmns">
+          <nav class="mobile-menu-nav">
+            <ul class="mobile-menu-list">
+              <li class="mobile-menu-item">
+                <a class="mobile-menu-link mcolor" href="#studio">Studio</a>
+              </li>
+              <li class="mobile-menu-item">
+                <a class="mobile-menu-link" href="#portfolio">Portfolio</a>
+              </li>
+              <li class="mobile-menu-item">
+                <a class="mobile-menu-link" href="#contacts">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="mobile-menu-bottom">
+            <address class="mobile-contacts">
+              <ul class="mobile-contacts-list">
+                <li class="mobile-contacts-item">
+                  <a class="mobile-contacts-link" href="tel:+110001111111">
+                    +11 (000) 111-11-11
+                  </a>
+                </li>
+                <li class="mobile-contacts-item">
+                  <a
+                    class="mobile-contacts-mail"
+                    href="mailto:info@devstudio.com"
+                  >
+                    info@devstudio.com
+                  </a>
+                </li>
+              </ul>
+            </address>
+
+            <ul class="mobile-social-list">
+              <li class="mobile-social-item">
+                <a href="#" class="mobile-social-link">
+                  <svg class="mobile-social-icon" width="24" height="24">
+                    <use href="./images/icons.svg#icon-instagram"></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="mobile-social-item">
+                <a href="#" class="mobile-social-link">
+                  <svg class="mobile-social-icon" width="24" height="24">
+                    <use href="./images/icons.svg#icon-twitter"></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="mobile-social-item">
+                <a href="#" class="mobile-social-link">
+                  <svg class="mobile-social-icon" width="24" height="24">
+                    <use href="./images/icons.svg#icon-facebook"></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="mobile-social-item">
+                <a href="#" class="mobile-social-link">
+                  <svg class="mobile-social-icon" width="24" height="24">
+                    <use href="./images/icons.svg#icon-linkedin"></use>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./js/modal.js"></script>
+    <script src="./js/menu.js"></script>
   </body>
 </html>
